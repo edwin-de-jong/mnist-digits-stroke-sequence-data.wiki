@@ -86,7 +86,7 @@ For this problem, the RMSE over all sequence steps in the test data is one examp
 2. Sequence classification, i.e. predicting the digit class given the stroke sequence:
    - The sequence is received either step by step, or (for systems that can deal with variable length sequences as input) in one go.
    - Once the entire sequence is received, the task is to predict the digit class ( 0 to 9 ).
-For this problem, the test error rate (% of test data sequences classified incorrectly), as used for the regular [MNIST benchmark](http://yann.lecun.com/exdb/mnist/), is a suitable error measure.
+For this problem, the test error rate (% of test data sequences classified incorrectly), as used for the regular [MNIST benchmark](http://yann.lecun.com/exdb/mnist/), is a suitable error measure. To facilitate this, target data files are provided that include a binary (one-hot) representation of the digit class.
 
 If you obtain results with this data set for either of these problems, or another variant, I'm happy to include them in an overview on this page; see contact info below.   
 
