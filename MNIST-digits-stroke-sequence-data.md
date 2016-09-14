@@ -15,6 +15,8 @@ Thresholded:
 ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-thresholded.png)
 Thinned:
 ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-thinned.png) 
+
+
 Sequence(positive y direction is downward): ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-sequence.png)
 
 Input image (MNIST training image no. 12):
