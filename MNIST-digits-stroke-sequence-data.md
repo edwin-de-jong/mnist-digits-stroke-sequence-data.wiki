@@ -46,7 +46,7 @@ Sequence: ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data
 ## Sequence data file format
 
 The files contain four columns:
-- dx and dy represent the movement in the horizontal and vertical direction, where the positive y direction is downward. The starting point is (0, 0). In the example below, the first line shows that the sequence starts at ( 0 + 18, 0 + 4), i.e. 18 points to the right from the top-left corner and 4 steps down. The next point is 1 step to the left (-1) and 1 step down (1), which gets us to (17, 5). 
+- dx and dy represent the movement in the horizontal and vertical direction, where the positive y direction is downward. The starting point is (0, 0). In the example for the figure '6' (training image 13, see sequence below), the first line shows that the sequence starts at ( 0 + 18, 0 + 4), i.e. 18 points to the right from the top-left corner and 4 steps down. The next point is 1 step to the left (-1) and 1 step down (1), which gets us to (17, 5). 
 - The third column (end-of-stroke, eos) is 1 when a point is the last point of a stroke, i.e. the pen will be lifted from the paper after that point. 
 - The fourth columnd (end-of-digit, eod) is 1 for the last point of the entire sequence. 
 
@@ -68,17 +68,6 @@ The corresponding [code project](https://github.com/edwin-de-jong/mnist-digits-a
 
 
 The complete sequence for this example is available [here](https://github.com/edwin-de-jong/mnist-digits-as-stroke-sequences/blob/master/fig/trainimg-13-inputdata.txt)
-
-And an example that requires two strokes:
-
-Input image (MNIST training image no. 58):
-![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-input.png)
-Thresholded:
-![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-thresholded.png)
-Thinned:
-![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-thinned.png) 
-
-[Sequence](https://github.com/edwin-de-jong/mnist-digits-as-stroke-sequences/blob/master/fig/trainimg-58-inputdata.txt) : ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-sequence.png)
 
 The data set aims to provide a consistent set of sequences, meaning that similar images should result in similar sequences. The choices made by the algorithm will sometimes differ from the choices made by humans who write digits; training sequence 58 provides an example.
 After the downward and rightward stroke, the TSP algorithm prefers to continue with the downward stroke, and then draw the remaining upper part of the rightmost line in the upward direction. Most humans would probably stop instead, and draw the rightmost line as a single stroke in one go. This reflects differences in the criteria or preferences that are optimized in selecting between different options. For the purpose of providing a consistent data set for sequence learning, any set of criteria used to guide these choices could be used in principle, as long the choices are made consistently and as long as the complexity of the resulting sequences is minimized. 
