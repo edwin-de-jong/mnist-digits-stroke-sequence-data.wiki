@@ -77,10 +77,17 @@ After the downward and rightward stroke, the TSP algorithm prefers to continue w
 ## Sequence learning benchmark
 
 This sequence learning dat set can be used for at least two different types of sequence learning challenges:
+1. Sequence prediction, i.e. predicting the stroke sequences themselves:
+..* Given step n, predict step n + 1
+..* The first step of each sequence will be unpredictable, assuming the sequences are presented in a random order. 
+For this problem, the RMSE over all sequence steps in the test data is one example of a suitable error measure.
 
+2. Sequence classification, i.e. predicting the digit class given the stroke sequence:
+..* The sequence is received either step by step, or (for systems that can deal with variable length sequences as input) in one go.
+..* Once the entire sequence is received, the task is to predict the digit class ( 0 to 9 ).
+For this problem, the test error rate (% of test data sequences classified incorrectly), as used for the regular [MNIST benchmark](http://yann.lecun.com/exdb/mnist/), is a suitable error measure.
 
-
-
+If you obtain results with this data set for either of these problems, or another variant, I'm happy to include them in an overview on this page; see contact info below.   
 
 ## Code
 
