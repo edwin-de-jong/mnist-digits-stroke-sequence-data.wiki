@@ -5,13 +5,13 @@ The MNIST handwritten digit images transformed into a data set for sequence lear
 
 Input image (MNIST training image no. 13):
 ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-input.png)
-<img src="fig/trainimg-13-input.png" width="48">
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-input.png)
 Thresholded:
-<img src="fig/trainimg-13-thresholded.png" width="48">
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-thresholded.png)
 Thinned:
-<img src="fig/trainimg-13-thinned.png" width="48"> 
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-thinned.png) 
 
-Sequence (positive y direction is downward): <img src="fig/trainimg-13-sequence.png" width="200">
+Sequence (positive y direction is downward): ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-sequence.png" width="200">
 
 |dx|dy|eos|eod|
 |---:|:----:|:---|:---|
@@ -33,13 +33,13 @@ The complete sequence for this example is available [here](https://github.com/ed
 And an example that requires two strokes:
 
 Input image (MNIST training image no. 58):
-<img src="fig/trainimg-58-input.png" width="48">
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-input.png)
 Thresholded:
-<img src="fig/trainimg-58-thresholded.png" width="48">
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-thresholded.png)
 Thinned:
-<img src="fig/trainimg-58-thinned.png" width="48"> 
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-thinned.png) 
 
-[Sequence](https://github.com/edwin-de-jong/mnist-digits-as-stroke-sequences/blob/master/fig/trainimg-58-inputdata.txt) : <img src="fig/trainimg-58-sequence.png" width="200">
+[Sequence](https://github.com/edwin-de-jong/mnist-digits-as-stroke-sequences/blob/master/fig/trainimg-58-inputdata.txt) : ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-58-sequence.png" width="200">
 
 The data set aims to provide a consistent set of sequences, meaning that similar images should result in similar sequences. The choices made by the algorithm will sometimes differ from the choices made by humans who write digits; training sequence 58 provides an example.
 After the downward and rightward stroke, the TSP algorithm prefers to continue with the downward stroke, and then draw the remaining upper part of the rightmost line in the upward direction. Most humans would probably stop instead, and draw the rightmost line as a single stroke in one go. This reflects differences in the criteria or preferences that are optimized in selecting between different options. For the purpose of providing a consistent data set for sequence learning, any set of criteria used to guide these choices could be used in principle, as long the choices are made consistently and as long as the complexity of the resulting sequences is minimized. 
@@ -64,5 +64,5 @@ Edwin D. de Jong holds the copyright of the MNIST stroke sequence data set, whic
 
 Please feel free to contact me for any questions or comments. My email is the 3 parts of my name in *reverse order*:
 
-<img src="fig/contact-info.png" width="700">
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/contact-info.png" width="700">
 
