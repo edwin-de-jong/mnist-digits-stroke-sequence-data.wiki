@@ -77,5 +77,5 @@ Edwin D. de Jong holds the copyright of the MNIST stroke sequence data set, whic
 
 Please feel free to contact me for any questions or comments. My email is the 3 parts of my name in *reverse order*:
 
-![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/contact-info.png" width="700">
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/contact-info.png)
 
