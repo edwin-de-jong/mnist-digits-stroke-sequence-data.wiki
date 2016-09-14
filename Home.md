@@ -3,7 +3,8 @@ The MNIST handwritten digit images transformed into a data set for sequence lear
 
 ## Download
 
-[Sequences](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/digit-images-thinned.tar.gz)
+[Sequences](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/raw/master/sequences.tar.gz)
+
 [Thinned images](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/digit-images-thinned.tar.gz)
 
 ## Examples
