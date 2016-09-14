@@ -1,6 +1,11 @@
 # mnist-digits-stroke-sequence-data
 The MNIST handwritten digit images transformed into a data set for sequence learning. This data set contains pen stroke sequences based on the original MNIST images.
 
+## Download
+
+[Sequences](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/digit-images-thinned.tar.gz)
+[Thinned images](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/digit-images-thinned.tar.gz)
+
 ## Examples
 
 Input image (MNIST training image no. 13):
