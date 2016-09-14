@@ -77,6 +77,7 @@ The complete sequence for this example is available [here](https://github.com/ed
 ## Sequence learning benchmark
 
 This sequence learning dat set can be used for at least two different types of sequence learning challenges:
+
 1. Sequence prediction, i.e. predicting the stroke sequences themselves:
    - Given step n, predict step n + 1
    - The first step of each sequence will be unpredictable, assuming the sequences are presented in a random order. 
