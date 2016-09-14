@@ -9,14 +9,13 @@ Thinned images: [digit-images-thinned.tar.gz](https://github.com/edwin-de-jong/m
 
 ## Examples
 
-Input image (MNIST training image no. 2):
-![Input image](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-2-input.png)
+Input image (MNIST training image no. 25):
+![Input image](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-input.png)
 Thresholded:
-![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-2-thresholded.png)
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-thresholded.png)
 Thinned:
-![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-2-thinned.png) 
-
-Sequence (positive y direction is downward): ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-2-sequence.png)
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-thinned.png) 
+Sequence(positive y direction is downward): ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-sequence.png)
 
 Input image (MNIST training image no. 12):
 ![Input image](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-12-input.png)
@@ -26,14 +25,13 @@ Thinned:
 ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-12-thinned.png) 
 Sequence: ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-12-sequence.png)
 
-Input image (MNIST training image no. 25):
-![Input image](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-input.png)
+Input image (MNIST training image no. 2):
+![Input image](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-2-input.png)
 Thresholded:
-![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-thresholded.png)
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-2-thresholded.png)
 Thinned:
-![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-thinned.png) 
-Sequence: ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-25-sequence.png)
-
+![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-2-thinned.png) 
+Sequence: ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-2-sequence.png)
 
 Input image (MNIST training image no. 13):
 ![Input image](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-input.png)
@@ -42,8 +40,6 @@ Thresholded:
 Thinned:
 ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-thinned.png) 
 Sequence: ![](https://github.com/edwin-de-jong/mnist-digits-stroke-sequence-data/blob/master/fig/trainimg-13-sequence.png)
-
-
 
 ## Sequence data file format
 
