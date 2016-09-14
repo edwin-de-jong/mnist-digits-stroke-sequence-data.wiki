@@ -50,7 +50,7 @@ The files contain four columns:
 - The third column (end-of-stroke, eos) is 1 when a point is the last point of a stroke, i.e. the pen will be lifted from the paper after that point. 
 - The fourth column (end-of-digit, eod) is 1 for the last point of the entire sequence. 
 
-The corresponding [code project](https://github.com/edwin-de-jong/mnist-digits-as-stroke-sequences/wiki/MNIST-digits-as-stroke-sequences) contains R functions for visualizing the sequences.
+The corresponding [code project](https://github.com/edwin-de-jong/mnist-digits-as-stroke-sequences/wiki/MNIST-digits-as-stroke-sequences-(code)) contains R functions for visualizing the sequences.
 
 Sequence for MNIST training image 13 (see figure '6' above):
 
@@ -84,7 +84,7 @@ This sequence learning dat set can be used for at least two different types of s
 
 ## Code
 
-The code that was used to create this data set is available [here]([code project](https://github.com/edwin-de-jong/mnist-digits-as-stroke-sequences/wiki/MNIST-digits-as-stroke-sequences)
+The code that was used to create this data set is available [here]([code project](https://github.com/edwin-de-jong/mnist-digits-as-stroke-sequences/wiki/MNIST-digits-as-stroke-sequences-(code))
 
 ## Terms of Use
 Edwin D. de Jong holds the copyright of the MNIST stroke sequence data set, which is a derivative work of the MNIST dataset. Yann LeCun (Courant Institute, NYU) and Corinna Cortes (Google Labs, New York) hold the copyright of the MNIST dataset, which is a derivative work from original NIST datasets. The MNIST stroke sequence dataset is made available under the terms of the [Creative Commons Attribution-Share Alike 3.0 license](https://creativecommons.org/licenses/by-sa/3.0/).
