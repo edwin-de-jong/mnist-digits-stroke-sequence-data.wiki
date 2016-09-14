@@ -4,6 +4,7 @@ The MNIST handwritten digit images transformed into a data set for sequence lear
 ## Examples
 
 Input image (MNIST training image no. 13):
+![](fig/trainimg-13-input.png)
 <img src="fig/trainimg-13-input.png" width="48">
 Thresholded:
 <img src="fig/trainimg-13-thresholded.png" width="48">
