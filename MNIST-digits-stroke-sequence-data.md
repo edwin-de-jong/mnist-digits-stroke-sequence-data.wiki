@@ -74,16 +74,16 @@ Sequence for MNIST training image 13 (see figure '6' above, see complete sequenc
 
 ## Sequence learning benchmark
 
-This sequence learning dat set can be used for at least two different types of sequence learning challenges:
+This sequence learning data set can be used for at least two different types of sequence learning challenges:
 
 1. Sequence prediction, i.e. predicting the stroke sequences themselves:
-   - Given step *k* of a sequence, predict step *k + 1*. If the steps of a length *n* sequence are numbered from 1 to *n*, then steps 1 to *n-1* are presented sequentially as inputs, and steps 2 to *n* must be predicted, feeding and predicting one step at a time. 
+   - Given step *k* of a sequence, predict step *k + 1*. If the steps of a length *n* sequence are numbered from *1* to *n*, then steps *1* to *n-1* are presented sequentially as inputs, and steps *2* to *n* must be predicted, feeding and predicting one step at a time. 
    - After presenting a sequence, the first step of the *next* sequence will be fundamentally unpredictable, assuming the sequences are presented in a random order, and does not form part of the prediction problem, as the above description implies. The RMSE over all predicted sequence steps in the test data, i.e. all steps excluding the first steps of the sequences, is one example of a suitable error measure for performance reporting. For training the model, other loss functions may be more suitable.
 
 2. Sequence classification, i.e. predicting the digit class given the stroke sequence:
    - The sequence is received either step by step, or (for systems that can deal with variable length sequences as input) in one go.
    - Once the entire sequence is received, the task is to predict the digit class ( 0 to 9 ).
-For this problem, the test error rate (% of test data sequences classified incorrectly), as used for the regular [MNIST benchmark](http://yann.lecun.com/exdb/mnist/), is a suitable error measure. To facilitate this, target data files are provided that include a binary (one-hot) representation of the digit class.
+For this problem, the test error rate (% of test data sequences classified incorrectly), as used for the regular [MNIST benchmark](http://yann.lecun.com/exdb/mnist/), is a suitable error measure. To facilitate this prediction problem type, target data files are provided that include a binary (one-hot) representation of the digit class.
 
 If you obtain results with this data set for either of these problems, or another variant, I'm happy to include them in an overview on this page; see contact info below.   
 
