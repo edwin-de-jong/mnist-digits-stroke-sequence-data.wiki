@@ -77,9 +77,8 @@ Sequence for MNIST training image 13 (see figure '6' above, see complete sequenc
 This sequence learning dat set can be used for at least two different types of sequence learning challenges:
 
 1. Sequence prediction, i.e. predicting the stroke sequences themselves:
-   - Given step n, predict step n + 1
-   - The first step of each sequence will be unpredictable, assuming the sequences are presented in a random order. 
-For this problem, the RMSE over all sequence steps in the test data is one example of a suitable error measure.
+   - Given step *k* of a sequence, predict step *k + 1*. If the steps of a length *n* sequence are numbered from 1 to *n*, then steps 1 to *n-1* are presented sequentially as inputs, and steps 2 to *n* must be predicted, feeding and predicting one step at a time. 
+   - After presenting a sequence, the first step of the *next* sequence will be fundamentally unpredictable, assuming the sequences are presented in a random order, and does not form part of the prediction problem, as the above description implies. The RMSE over all predicted sequence steps in the test data, i.e. all steps excluding the first steps of the sequences, is one example of a suitable error measure for performance reporting. For training the model, other loss functions may be more suitable.
 
 2. Sequence classification, i.e. predicting the digit class given the stroke sequence:
    - The sequence is received either step by step, or (for systems that can deal with variable length sequences as input) in one go.
